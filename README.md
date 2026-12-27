@@ -1,42 +1,36 @@
-# Hi, I'm Festus Justo Kinyanyi 👋
+# Festus Justo Kinyanyi
 
 ### Occupational Therapy | Healthcare Technology | Software Development
 
-I'm passionate about the intersection of healthcare and technology. I explore how digital solutions, software development, and data analytics can improve healthcare delivery and support better outcomes.
+I'm interested in how healthcare and technology can work together to solve everyday problems. My background and interests in occupational therapy have shaped my appreciation for practical, people-centred solutions.
 
-I enjoy building practical applications, exploring new technologies, and developing solutions to real-world problems.
+I also enjoy working with technology, building web applications, exploring data, and learning how digital tools can make services more accessible and efficient.
 
----
+## About Me
 
-## 👨‍💻 About Me
+My interests sit at the intersection of healthcare, technology, and problem-solving. I enjoy learning by building, experimenting with ideas, and developing solutions that address real needs.
 
-- 🏥 Interested in Occupational Therapy, rehabilitation, and patient-centred care.
-- 💻 Exploring full-stack development and building web applications.
-- 📊 Interested in data analytics and data-driven decision-making.
-- 🚀 Passionate about digital health innovation and technology.
-- 🌍 Based in Kenya.
-- 📚 Always learning, experimenting, and improving my skills.
+Some of the areas I spend time exploring include:
 
-## 🛠️ Areas of Interest
+- Occupational therapy and rehabilitation
+- Healthcare technology and digital health
+- Web application development
+- Data analytics and visualisation
+- Practical digital solutions for everyday challenges
 
-- Occupational Therapy and Rehabilitation
-- Healthcare Technology and Digital Health
-- Full-Stack Web Development
-- Data Analytics
-- Healthcare Innovation
-- User-Centred Digital Solutions
+## Selected Projects
 
-## 📂 Featured Projects
+Here are some of the projects I've been working on:
 
-- **RehabConnect** – [View Repository](https://github.com/omollo1/rehabconnect)
-- **Med Clinical Queue** – [View Repository](https://github.com/omollo1/Med-clinical-queue)
-- **Kinyanyi Portfolio** – [View Repository](https://github.com/omollo1/kinyanyi-portfolio)
+- [RehabConnect](https://github.com/omollo1/rehabconnect)
+- [Med Clinical Queue](https://github.com/omollo1/Med-clinical-queue)
+- [Kinyanyi Portfolio](https://github.com/omollo1/kinyanyi-portfolio)
 
-## 🌐 Connect With Me
+## Find Me Online
 
-- **GitHub:** [@omollo1](https://github.com/omollo1)
 - **Portfolio:** [kinyanyi.vercel.app](https://kinyanyi.vercel.app)
+- **GitHub:** [github.com/omollo1](https://github.com/omollo1)
 
 ---
 
-*Building, learning, and exploring technology-driven solutions for better healthcare.*
+I'm always learning, building, and looking for better ways to turn ideas into useful solutions.
